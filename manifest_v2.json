@@ -1,0 +1,31 @@
+{
+  "item": {
+    "id": "com.aicode.bandvocab",
+    "restype": "quick_app",
+    "name": "高中英语单词_人教版",
+    "description": "免费资源\n\n如果第1次下载不成功的话，多下几次就行了\n本人试了两次成功了 \n\nqq反馈群：1139154692",
+    "preview": [
+      "media/IMG_20261205_224009.webp",
+      "media/Image_1796533235855_25.png",
+      "media/Image_1796533330659_338.png",
+      "media/Image_1796533237435_25.png"
+    ],
+    "icon": "media/Image_1796533235855_25.png",
+    "cover": "media/Image_1796533237435_25.png",
+    "author": [
+      {
+        "name": "xingmaoto",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb11": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.bandvocab.debug.1.1.0.rpk",
+      "versionCode": 1
+    }
+  },
+  "ext": {}
+}
